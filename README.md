@@ -14,8 +14,8 @@ I'm a technology executive and engineering leader who champions **AI and cloud t
 
 | Project | What it does |
 | :-- | :-- |
-| [awesome-aws-ai-apps](https://github.com/triggeredmindspace/awesome-aws-ai-apps) | Reference AI apps on AWS, including permission-aware enterprise RAG |
-| [aws-ai-apps-agent](https://github.com/triggeredmindspace/aws-ai-apps-agent) | The agent that builds, fixes and improves that collection |
+| [awesome-aws-ai-apps](https://github.com/jayjoshi-labs/awesome-aws-ai-apps) | Reference AI apps on AWS, including permission-aware enterprise RAG |
+| [aws-ai-apps-agent](https://github.com/jayjoshi-labs/aws-ai-apps-agent) | The agent that builds, fixes and improves that collection |
 
 ## Writing
 
